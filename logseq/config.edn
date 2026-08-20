@@ -1,0 +1,24 @@
+{:meta/version 1
+ :preferred-format "Markdown"
+ :preferred-workflow :now
+
+ ;; 从稳定入口进入主题笔记；journal 仍可通过左侧栏访问。
+ :default-home {:page "首页"
+                :sidebar "会计/阅读地图"}
+
+ :default-templates {:journals ""}
+ :hidden [".git"]
+ :start-of-week 1
+
+ :ui/enable-tooltip? true
+ :ui/show-full-blocks? false
+ :ui/auto-expand-block-refs? true
+ :ui/show-empty-bullets? false
+
+ :feature/enable-block-timestamps? false
+ :feature/enable-search-remove-accents? true
+ :shortcut/doc-mode-enter-for-new-block? false
+ :block/content-max-length 10000
+
+ :shortcuts {}
+ :commands []}

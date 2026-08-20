@@ -1,0 +1,11 @@
+# Logseq local state and recoverable files
+logseq/.recycle/
+logseq/bak/
+logseq/version-files/
+logseq/.graphs-txid.edn
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
